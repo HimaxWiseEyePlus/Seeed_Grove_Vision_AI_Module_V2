@@ -153,7 +153,8 @@ CUSTOMER ?= seeed
 # tflm_yolo11_od
 # tflm_yolov8_gender_cls
 ##
-APP_TYPE = tflm_face_embedding
+APP_TYPE = sscma
+TARGET ?= GROVE_VISION_AI_V2
  
 ### Options above must be added before include options.mk ###
 override EPII_ROOT := $(strip $(subst \,/,$(EPII_ROOT)))
